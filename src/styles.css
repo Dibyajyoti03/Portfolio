@@ -851,6 +851,12 @@ h1 span {
   background-color: var(--paper);
 }
 
+.freelance-work-heading {
+  margin: clamp(3rem, 6vw, 5rem) 0 1.5rem;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 900;
+}
+
 .project-deck {
   display: grid;
   grid-template-columns: 1fr;
@@ -876,6 +882,10 @@ h1 span {
   min-height: 360px;
   display: flex;
   flex-direction: column;
+}
+
+.freelance-project-card {
+  min-height: 270px;
 }
 
 .project-number {
@@ -1054,6 +1064,22 @@ h1 span {
   color: var(--textMuted);
   font-size: 0.95rem;
   line-height: 1.6;
+}
+
+.timeline-project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  color: var(--accentColor);
+  font-size: 0.84rem;
+  font-weight: 800;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.timeline-project-link:hover {
+  color: var(--accentPink);
+  transform: translateX(3px);
 }
 
 /* Contact Section */

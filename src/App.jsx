@@ -24,7 +24,7 @@ const navItems = [
   { label: "Profile", href: "#profile" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
-  { label: "Training", href: "#training" },
+  { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -139,7 +139,68 @@ const projects = [
   },
 ];
 
+const freelanceProjects = [
+  {
+    name: "SLTech CRM",
+    type: "Freelance CRM project",
+    stack: [],
+    details: ["CRM project for SLTech."],
+    sandbox: false,
+  },
+  {
+    name: "Manka Jewellery E-Commerce",
+    type: "Freelance e-commerce project",
+    url: "https://dazzle-landing-page.lovable.app/",
+    linkLabel: "Visit website",
+    stack: [],
+    details: ["E-commerce project for Manka Jewellery."],
+    sandbox: false,
+  },
+  {
+    name: "Varsha Matrimony",
+    type: "Freelance website",
+    url: "https://varshamatrimony.com/",
+    linkLabel: "Visit website",
+    stack: [],
+    details: ["Website project for Varsha Matrimony."],
+    sandbox: false,
+  },
+  {
+    name: "Brew & Co",
+    type: "Freelance project",
+    url: "https://brewandco.in/",
+    linkLabel: "Visit website",
+    stack: [],
+    details: ["Freelance project for Brew & Co."],
+    sandbox: false,
+  },
+  {
+    name: "Advocate Susil Kumar Mohapatra Memorial Foundation",
+    type: "NGO website",
+    url: "https://askmmfaet.org/",
+    linkLabel: "Visit website",
+    stack: [],
+    details: ["Website for the Advocate Susil Kumar Mohapatra Memorial Foundation and Educational Trust."],
+    sandbox: false,
+  },
+  {
+    name: "Duro Maker Interior Design",
+    type: "Interior design website",
+    url: "https://duromaker.vercel.app/",
+    linkLabel: "Visit website",
+    stack: [],
+    details: ["Website project for Duro Maker Interior Design."],
+    sandbox: false,
+  },
+];
+
 const timeline = [
+  {
+    date: "Aug 1 2026 - Sep 15 2026",
+    title: "Internship - BlinkieFash",
+    detail: "Internship at BlinkieFash, a fashion marketplace serving brands, boutiques, and local stores.",
+    url: "https://blinkiefash.in",
+  },
   {
     date: "Jan 2026 - Feb 2026",
     title: "Core Java Internship - Skillifyz Technologies",
@@ -955,19 +1016,58 @@ function Projects({ onOpenSandbox }) {
                     <li key={detail}>{detail}</li>
                   ))}
                 </ul>
-                <div className="project-card-footer">
-                  <a className="project-link" href={project.url} target="_blank" rel="noreferrer">
-                    <i className="bi bi-github"></i>
-                    View GitHub
-                  </a>
-                  <button className="project-link sandbox-trigger-btn" onClick={() => onOpenSandbox(project)}>
-                    <i className="bi bi-play-fill"></i>
-                    Run Sandbox
-                  </button>
-                </div>
+                {(project.url || project.sandbox !== false) && (
+                  <div className="project-card-footer">
+                    {project.url && (
+                      <a className="project-link" href={project.url} target="_blank" rel="noreferrer">
+                        <i className={`bi ${project.linkLabel ? "bi-box-arrow-up-right" : "bi-github"}`}></i>
+                        {project.linkLabel || "View GitHub"}
+                      </a>
+                    )}
+                    {project.sandbox !== false && (
+                      <button className="project-link sandbox-trigger-btn" onClick={() => onOpenSandbox(project)}>
+                        <i className="bi bi-play-fill"></i>
+                        Run Sandbox
+                      </button>
+                    )}
+                  </div>
+                )}
               </TiltCard>
             );
           })}
+        </div>
+        <h3 className="freelance-work-heading section-reveal">Freelance Work</h3>
+        <div className="project-deck">
+          {freelanceProjects.map((project, index) => (
+            <TiltCard
+              className="project-card freelance-project-card card-surface section-reveal"
+              key={project.name}
+            >
+              <div className="project-number">{String(index + 1).padStart(2, "0")}</div>
+              <div className="project-main">
+                <p className="eyebrow">{project.type}</p>
+                <h3>{project.name}</h3>
+                <div className="chip-wrap">
+                  {project.stack.map((item) => (
+                    <span key={item}>{item}</span>
+                  ))}
+                </div>
+              </div>
+              <ul>
+                {project.details.map((detail) => (
+                  <li key={detail}>{detail}</li>
+                ))}
+              </ul>
+              {project.url && (
+                <div className="project-card-footer">
+                  <a className="project-link" href={project.url} target="_blank" rel="noreferrer">
+                    <i className="bi bi-box-arrow-up-right"></i>
+                    {project.linkLabel}
+                  </a>
+                </div>
+              )}
+            </TiltCard>
+          ))}
         </div>
       </div>
     </section>
@@ -976,11 +1076,11 @@ function Projects({ onOpenSandbox }) {
 
 function Training() {
   return (
-    <section className="section-padding flow-section" id="training">
+    <section className="section-padding flow-section" id="experience">
       <div className="container">
         <div className="section-head section-reveal">
           <p className="eyebrow">Timeline</p>
-          <h2 style={{ fontSize: "clamp(2rem, 3.5vw, 3rem)", fontWeight: 900 }}>Internships & Education</h2>
+          <h2 style={{ fontSize: "clamp(2rem, 3.5vw, 3rem)", fontWeight: 900 }}>Experience & Education</h2>
         </div>
         <div className="timeline-card card-surface section-reveal">
           <div className="timeline-list">
@@ -991,6 +1091,12 @@ function Training() {
                 <div>
                   <h3>{item.title}</h3>
                   <p>{item.detail}</p>
+                  {item.url && (
+                    <a className="timeline-project-link" href={item.url} target="_blank" rel="noreferrer">
+                      <i className="bi bi-box-arrow-up-right"></i>
+                      Visit BlinkieFash
+                    </a>
+                  )}
                 </div>
               </article>
             ))}
