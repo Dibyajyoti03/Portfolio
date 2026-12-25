@@ -1,0 +1,1602 @@
+{
+  "version": 2,
+  "status": "ok",
+  "url": "https://divithchhajed.com/",
+  "theme": "both",
+  "measuredAt": "2026-12-25T17:18:08.767Z",
+  "pages": [
+    {
+      "url": "https://divithchhajed.com/",
+      "roles": {
+        "bg": {
+          "value": "rgb(10, 14, 42)",
+          "selector": "body",
+          "count": 1,
+          "crop": "crops/bg.png"
+        },
+        "surface": {
+          "value": "rgb(31, 48, 255)",
+          "selector": "div.layout > div.page-loader > div.page-loader__wall",
+          "count": 1,
+          "crop": "crops/surface.png"
+        },
+        "fg": {
+          "value": "rgb(244, 242, 238)",
+          "selector": "div.home__content > section.intro > p.intro__text",
+          "count": 8,
+          "crop": "crops/fg.png"
+        },
+        "muted": {
+          "value": "rgb(140, 144, 176)",
+          "selector": "div.layout > div.page-loader > div.page-loader__meta",
+          "count": 5,
+          "crop": "crops/muted.png"
+        },
+        "border": {
+          "value": "rgb(29, 37, 96)",
+          "selector": "div.services__stage > ul.services__list > li.services__row",
+          "count": 3,
+          "crop": "crops/border.png"
+        },
+        "accent": {
+          "value": "rgb(143, 155, 255)",
+          "selector": "div.home__content > section.intro > a.intro__link",
+          "count": 1,
+          "crop": "crops/accent.png"
+        }
+      },
+      "textRoles": [
+        {
+          "role": "h2",
+          "selector": "section.services.services--pinned > div.services__stage > h2.services__heading",
+          "fontFamily": "\"Bebas Neue\", Impact, sans-serif",
+          "fontSize": 100.8,
+          "lineHeight": 85.68,
+          "fontWeight": 400,
+          "letterSpacing": 0
+        },
+        {
+          "role": "h3",
+          "selector": "li.services__row > div.services__head > h3.services__title",
+          "fontFamily": "\"Bebas Neue\", Impact, sans-serif",
+          "fontSize": 86.4,
+          "lineHeight": 77.76,
+          "fontWeight": 400,
+          "letterSpacing": -1.728
+        },
+        {
+          "role": "body",
+          "selector": "div.home__content > section.intro > p.intro__text",
+          "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "fontSize": 63.36,
+          "lineHeight": 70.9632,
+          "fontWeight": 500,
+          "letterSpacing": -1.2672
+        },
+        {
+          "role": "small",
+          "selector": "li.stats__item > span.stats__label > small",
+          "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "fontSize": 14,
+          "lineHeight": 22.4,
+          "fontWeight": 400,
+          "letterSpacing": 0
+        }
+      ],
+      "fonts": [
+        {
+          "family": "Bebas Neue",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "500",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "600",
+          "style": "normal"
+        }
+      ],
+      "customProperties": {
+        "root": {},
+        "themes": {}
+      },
+      "radii": [],
+      "spacing": [
+        {
+          "px": 72,
+          "count": 2
+        },
+        {
+          "px": 44,
+          "count": 4
+        },
+        {
+          "px": 172,
+          "count": 1
+        }
+      ],
+      "transitions": {
+        "durations": [
+          {
+            "ms": 500,
+            "count": 44
+          },
+          {
+            "ms": 600,
+            "count": 44
+          },
+          {
+            "ms": 400,
+            "count": 2
+          }
+        ],
+        "easings": [
+          {
+            "value": "ease",
+            "count": 46
+          },
+          {
+            "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+            "count": 44
+          }
+        ]
+      },
+      "layout": {
+        "desktop": {
+          "gutter": 72
+        },
+        "phone": {
+          "gutter": 24
+        }
+      },
+      "accentConfidence": 0.3,
+      "motion": {
+        "animations": [
+          {
+            "trigger": "load",
+            "role": "section",
+            "selector": "div.services__float",
+            "props": [
+              "opacity"
+            ],
+            "from": {
+              "opacity": "1"
+            },
+            "to": {
+              "opacity": "0"
+            },
+            "duration": 500,
+            "delay": 0,
+            "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+            "at": 942
+          },
+          {
+            "trigger": "scroll",
+            "role": "other",
+            "selector": "div.custom-cursor",
+            "props": [
+              "opacity"
+            ],
+            "from": {
+              "opacity": "0"
+            },
+            "to": {
+              "opacity": "1"
+            },
+            "duration": 250,
+            "delay": 0,
+            "easing": "ease",
+            "at": 2938
+          },
+          {
+            "trigger": "scroll",
+            "role": "other",
+            "selector": "div.custom-cursor-dot",
+            "props": [
+              "opacity"
+            ],
+            "from": {
+              "opacity": "0"
+            },
+            "to": {
+              "opacity": "1"
+            },
+            "duration": 200,
+            "delay": 0,
+            "easing": "ease",
+            "at": 2938
+          },
+          {
+            "trigger": "scroll",
+            "role": "other",
+            "selector": "g",
+            "props": [
+              "opacity"
+            ],
+            "from": {
+              "opacity": "0"
+            },
+            "to": {
+              "opacity": "0.0847826"
+            },
+            "duration": 100,
+            "delay": 0,
+            "easing": "linear",
+            "at": 2938
+          },
+          {
+            "trigger": "scroll",
+            "role": "other",
+            "selector": "g",
+            "props": [
+              "opacity"
+            ],
+            "from": {
+              "opacity": "0"
+            },
+            "to": {
+              "opacity": "0.154304"
+            },
+            "duration": 100,
+            "delay": 0,
+            "easing": "linear",
+            "at": 2944
+          },
+          {
+            "trigger": "scroll",
+            "role": "other",
+            "selector": "g",
+            "props": [
+              "opacity"
+            ],
+            "from": {
+              "opacity": "0.010647"
+            },
+            "to": {
+              "opacity": "0.253703"
+            },
+            "duration": 100,
+            "delay": 0,
+            "easing": "linear",
+            "at": 2968
+          },
+          {
+            "trigger": "scroll",
+            "role": "other",
+            "selector": "g",
+            "props": [
+              "opacity"
+            ],
+            "from": {
+              "opacity": "0.253703"
+            },
+            "to": {
+              "opacity": "0.613037"
+            },
+            "duration": 100,
+            "delay": 0,
+            "easing": "linear",
+            "at": 3218
+          }
+        ],
+        "library": "lenis",
+        "reducedMotion": true
+      }
+    },
+    {
+      "url": "https://divithchhajed.com/about",
+      "roles": {
+        "bg": {
+          "value": "rgb(10, 14, 42)",
+          "selector": "body",
+          "count": 1,
+          "crop": "crops/page-2-bg.png"
+        },
+        "surface": {
+          "value": "rgb(31, 48, 255)",
+          "selector": "div.layout > div.page-loader > div.page-loader__wall",
+          "count": 1,
+          "crop": "crops/page-2-surface.png"
+        },
+        "fg": {
+          "value": "rgb(244, 242, 238)",
+          "selector": "div.about > section.about__story > p.about__story-text",
+          "count": 10,
+          "crop": "crops/page-2-fg.png"
+        },
+        "muted": {
+          "value": "rgb(255, 255, 255)",
+          "selector": "div.relationship-infra__content > div.relationship-infra__text > p",
+          "count": 3,
+          "crop": "crops/page-2-muted.png"
+        },
+        "meta": {
+          "value": "rgb(140, 144, 176)",
+          "selector": "div.page-loader > div.page-loader__meta > span",
+          "count": 9,
+          "crop": "crops/page-2-meta.png"
+        },
+        "border": {
+          "value": "rgb(29, 37, 96)",
+          "selector": "div.layout__page > div.about > section.about__story",
+          "count": 3,
+          "crop": "crops/page-2-border.png"
+        },
+        "accent": {
+          "value": "rgba(255, 255, 255, 0.08)",
+          "selector": "div.demo__phone > div.crm__tabs > button.is-active",
+          "count": 1,
+          "crop": "crops/page-2-accent.png"
+        },
+        "accent-on": {
+          "value": "rgb(244, 242, 238)",
+          "selector": "div.demo__phone > div.crm__tabs > button.is-active",
+          "count": 1,
+          "crop": "crops/page-2-accent-on.png"
+        }
+      },
+      "textRoles": [
+        {
+          "role": "h1",
+          "selector": "section.about__hero > div.about__intro > h1.about__name",
+          "fontFamily": "\"Bebas Neue\", Impact, sans-serif",
+          "fontSize": 172.8,
+          "lineHeight": 152.064,
+          "fontWeight": 400,
+          "letterSpacing": -3.456
+        },
+        {
+          "role": "h2",
+          "selector": "section.relationship-infra > div.relationship-infra__content > h2.relationship-infra__title",
+          "fontFamily": "\"Bebas Neue\", Impact, sans-serif",
+          "fontSize": 47.52,
+          "lineHeight": 57.024,
+          "fontWeight": 400,
+          "letterSpacing": 0.9504
+        },
+        {
+          "role": "body",
+          "selector": "div.approach__content > div.approach__item > p.text-reveal.approach__item-description",
+          "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "fontSize": 31.68,
+          "lineHeight": 47.52,
+          "fontWeight": 500,
+          "letterSpacing": 0
+        },
+        {
+          "role": "small",
+          "selector": "div.crm__tabs > button > small",
+          "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "fontSize": 14,
+          "lineHeight": 22.4,
+          "fontWeight": 400,
+          "letterSpacing": 0
+        },
+        {
+          "role": "button",
+          "selector": "div.demo__phone > div.crm__tabs > button.is-active",
+          "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "fontSize": 12,
+          "lineHeight": 19.2,
+          "fontWeight": 400,
+          "letterSpacing": 0
+        },
+        {
+          "role": "nav",
+          "selector": "nav.navbar.navbar--light > div.navbar__logo > a",
+          "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "fontSize": 16,
+          "lineHeight": 25.6,
+          "fontWeight": 400,
+          "letterSpacing": 0
+        }
+      ],
+      "fonts": [
+        {
+          "family": "Bebas Neue",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "500",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "600",
+          "style": "normal"
+        }
+      ],
+      "customProperties": {
+        "root": {},
+        "themes": {}
+      },
+      "radii": [
+        {
+          "px": 9999,
+          "count": 1,
+          "kind": "button",
+          "selector": "div.demo__phone > div.crm__tabs > button.is-active",
+          "crop": "crops/page-2-radius-button-9999.png"
+        },
+        {
+          "px": 18,
+          "count": 2,
+          "kind": "card",
+          "selector": "div.demo__phone > div.crm__stats > div.crm__stat.crm__stat--ring",
+          "crop": "crops/page-2-radius-card-18.png"
+        },
+        {
+          "px": 17,
+          "count": 5,
+          "kind": "card",
+          "selector": "div.demo__phone > ul.crm__list > li",
+          "crop": "crops/page-2-radius-card-17.png"
+        },
+        {
+          "px": 40,
+          "count": 1,
+          "kind": "featured",
+          "selector": "div.relationship-infra__demo > div.demo.demo--crm > div.demo__phone",
+          "crop": "crops/page-2-radius-featured-40.png"
+        }
+      ],
+      "spacing": [
+        {
+          "px": 8,
+          "count": 1
+        },
+        {
+          "px": 12,
+          "count": 8
+        },
+        {
+          "px": 16,
+          "count": 2
+        },
+        {
+          "px": 10,
+          "count": 17
+        },
+        {
+          "px": 4,
+          "count": 2
+        },
+        {
+          "px": 198,
+          "count": 1
+        },
+        {
+          "px": 72,
+          "count": 5
+        },
+        {
+          "px": 40,
+          "count": 2
+        },
+        {
+          "px": 172,
+          "count": 2
+        },
+        {
+          "px": 158,
+          "count": 1
+        },
+        {
+          "px": 100,
+          "count": 2
+        },
+        {
+          "px": 58,
+          "count": 2
+        }
+      ],
+      "containerMax": 640,
+      "transitions": {
+        "durations": [
+          {
+            "ms": 200,
+            "count": 2
+          }
+        ],
+        "easings": [
+          {
+            "value": "ease",
+            "count": 2
+          }
+        ]
+      },
+      "layout": {
+        "desktop": {},
+        "phone": {
+          "gutter": 24
+        }
+      },
+      "accentCandidates": [
+        {
+          "value": "rgba(255, 255, 255, 0.08)",
+          "score": 29,
+          "chroma": 0,
+          "controls": 1,
+          "links": 6,
+          "selector": "div.demo__phone > div.crm__tabs > button.is-active",
+          "crop": "crops/page-2-accent-candidate-1.png"
+        }
+      ],
+      "accentConfidence": 1
+    },
+    {
+      "url": "https://divithchhajed.com/work",
+      "roles": {
+        "bg": {
+          "value": "rgb(10, 14, 42)",
+          "selector": "body",
+          "count": 1,
+          "crop": "crops/page-3-bg.png"
+        },
+        "surface": {
+          "value": "rgb(31, 48, 255)",
+          "selector": "div.layout > div.page-loader > div.page-loader__wall",
+          "count": 1,
+          "crop": "crops/page-3-surface.png"
+        },
+        "fg": {
+          "value": "rgb(244, 242, 238)",
+          "selector": "body",
+          "count": 1,
+          "crop": "crops/page-3-fg.png"
+        },
+        "muted": {
+          "value": "rgb(140, 144, 176)",
+          "selector": "div.layout > div.page-loader > div.page-loader__meta",
+          "count": 1,
+          "crop": "crops/page-3-muted.png"
+        },
+        "fg-2": {
+          "value": "rgb(255, 255, 255)",
+          "selector": "li > a > span.rolling-text",
+          "count": 125,
+          "crop": "crops/page-3-fg-2.png"
+        },
+        "accent": {
+          "value": "rgb(255, 255, 255)",
+          "selector": "ul.navbar__menu.navbar__menu--desktop > li > a",
+          "count": 5,
+          "crop": "crops/page-3-accent.png"
+        }
+      },
+      "textRoles": [
+        {
+          "role": "h2",
+          "selector": "section.collab-grid > header.collab-grid__head > h2",
+          "fontFamily": "\"Bebas Neue\", Impact, sans-serif",
+          "fontSize": 129.6,
+          "lineHeight": 110.16,
+          "fontWeight": 400,
+          "letterSpacing": 0
+        },
+        {
+          "role": "body",
+          "selector": "body",
+          "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "fontSize": 16,
+          "lineHeight": 25.6,
+          "fontWeight": 400,
+          "letterSpacing": 0
+        },
+        {
+          "role": "nav",
+          "selector": "nav.navbar.navbar--light > div.navbar__logo > a",
+          "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "fontSize": 16,
+          "lineHeight": 25.6,
+          "fontWeight": 400,
+          "letterSpacing": 0
+        }
+      ],
+      "fonts": [
+        {
+          "family": "Bebas Neue",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "500",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "600",
+          "style": "normal"
+        }
+      ],
+      "customProperties": {
+        "root": {},
+        "themes": {}
+      },
+      "radii": [],
+      "spacing": [
+        {
+          "px": 172,
+          "count": 1
+        },
+        {
+          "px": 72,
+          "count": 1
+        }
+      ],
+      "transitions": {
+        "durations": [],
+        "easings": []
+      },
+      "gradients": [
+        {
+          "role": "hero",
+          "value": "radial-gradient(90% 70% at 75% 50%, rgba(20, 26, 107, 0.7) 0%, rgba(0, 0, 0, 0) 70%)"
+        }
+      ],
+      "hero": {
+        "background": "gradient",
+        "value": "radial-gradient(90% 70% at 75% 50%, rgba(20, 26, 107, 0.7) 0%, rgba(0, 0, 0, 0) 70%)"
+      },
+      "layout": {
+        "desktop": {},
+        "phone": {
+          "gutter": 24
+        }
+      },
+      "accentConfidence": 0.3
+    },
+    {
+      "url": "https://divithchhajed.com/playground",
+      "roles": {
+        "bg": {
+          "value": "rgb(10, 14, 42)",
+          "selector": "body",
+          "count": 1,
+          "crop": "crops/page-4-bg.png"
+        },
+        "surface": {
+          "value": "rgb(31, 48, 255)",
+          "selector": "div.layout > div.page-loader > div.page-loader__wall",
+          "count": 1,
+          "crop": "crops/page-4-surface.png"
+        },
+        "fg": {
+          "value": "rgb(140, 144, 176)",
+          "selector": "div.build__copy > ul.build__stack > li",
+          "count": 9,
+          "crop": "crops/page-4-fg.png"
+        },
+        "muted": {
+          "value": "rgb(244, 242, 238)",
+          "selector": "div.demo__phone > ul.nag__list > li",
+          "count": 1,
+          "crop": "crops/page-4-muted.png"
+        },
+        "fg-2": {
+          "value": "rgb(255, 255, 255)",
+          "selector": "li > a > span.rolling-text",
+          "count": 125,
+          "crop": "crops/page-4-fg-2.png"
+        },
+        "border": {
+          "value": "rgb(29, 37, 96)",
+          "selector": "div.layout__page > div.playground > section.build",
+          "count": 16,
+          "crop": "crops/page-4-border.png"
+        },
+        "accent": {
+          "value": "rgba(255, 255, 255, 0.04)",
+          "selector": "div.demo__phone > div.plate__foods > button",
+          "count": 8,
+          "crop": "crops/page-4-accent.png"
+        },
+        "accent-on": {
+          "value": "rgb(244, 242, 238)",
+          "selector": "div.demo__phone > div.plate__foods > button",
+          "count": 1,
+          "crop": "crops/page-4-accent-on.png"
+        },
+        "accent-hover": {
+          "value": "rgba(31, 48, 255, 0.25)",
+          "selector": "div.demo__phone > div.plate__foods > button:hover",
+          "count": 1,
+          "crop": "crops/page-4-accent.png"
+        },
+        "accent-active": {
+          "value": "rgba(31, 48, 255, 0.25)",
+          "selector": "div.demo__phone > div.plate__foods > button:active",
+          "count": 1,
+          "crop": "crops/page-4-accent.png"
+        }
+      },
+      "textRoles": [
+        {
+          "role": "h1",
+          "selector": "div.playground > section.playground__hero > h1.playground__title",
+          "fontFamily": "\"Bebas Neue\", Impact, sans-serif",
+          "fontSize": 216,
+          "lineHeight": 194.4,
+          "fontWeight": 400,
+          "letterSpacing": -4.32
+        },
+        {
+          "role": "h2",
+          "selector": "section.build > div.build__copy > h2.build__name",
+          "fontFamily": "\"Bebas Neue\", Impact, sans-serif",
+          "fontSize": 129.6,
+          "lineHeight": 110.16,
+          "fontWeight": 400,
+          "letterSpacing": 0
+        },
+        {
+          "role": "body",
+          "selector": "div.demo.demo--nag > div.demo__hint > p.demo__hint-bubble",
+          "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "fontSize": 13,
+          "lineHeight": 18.85,
+          "fontWeight": 500,
+          "letterSpacing": 0
+        },
+        {
+          "role": "small",
+          "selector": "div.plate__foods > button > small",
+          "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "fontSize": 10,
+          "lineHeight": 12,
+          "fontWeight": 400,
+          "letterSpacing": 0
+        },
+        {
+          "role": "button",
+          "selector": "div.demo__phone > div.plate__foods > button",
+          "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "fontSize": 12,
+          "lineHeight": 14.4,
+          "fontWeight": 400,
+          "letterSpacing": 0
+        },
+        {
+          "role": "nav",
+          "selector": "nav.navbar.navbar--light > div.navbar__logo > a",
+          "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+          "fontSize": 16,
+          "lineHeight": 25.6,
+          "fontWeight": 400,
+          "letterSpacing": 0
+        }
+      ],
+      "fonts": [
+        {
+          "family": "Bebas Neue",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "500",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "600",
+          "style": "normal"
+        },
+        {
+          "family": "Inter",
+          "weight": "700",
+          "style": "normal"
+        }
+      ],
+      "customProperties": {
+        "root": {},
+        "themes": {}
+      },
+      "radii": [
+        {
+          "px": 17,
+          "count": 8,
+          "kind": "button",
+          "selector": "div.demo__phone > div.plate__foods > button",
+          "crop": "crops/page-4-radius-button-17.png"
+        },
+        {
+          "px": 17,
+          "count": 1,
+          "kind": "input",
+          "selector": "div.demo__phone > form.nag__add > input",
+          "crop": "crops/page-4-radius-input-17.png"
+        },
+        {
+          "px": 9999,
+          "count": 2,
+          "kind": "card",
+          "selector": "div.interest > form.interest__form > div.interest__row",
+          "crop": "crops/page-4-radius-card-9999.png"
+        },
+        {
+          "px": 16,
+          "count": 1,
+          "kind": "card",
+          "selector": "div.demo__phone > ul.nag__list > li",
+          "crop": "crops/page-4-radius-card-16.png"
+        },
+        {
+          "px": 40,
+          "count": 2,
+          "kind": "featured",
+          "selector": "div.build__demo > div.demo.demo--nag > div.demo__phone",
+          "crop": "crops/page-4-radius-featured-40.png"
+        }
+      ],
+      "spacing": [
+        {
+          "px": 10,
+          "count": 8
+        },
+        {
+          "px": 4,
+          "count": 8
+        },
+        {
+          "px": 6,
+          "count": 4
+        },
+        {
+          "px": 8,
+          "count": 4
+        },
+        {
+          "px": 14,
+          "count": 2
+        },
+        {
+          "px": 12,
+          "count": 2
+        },
+        {
+          "px": 198,
+          "count": 1
+        },
+        {
+          "px": 72,
+          "count": 3
+        },
+        {
+          "px": 20,
+          "count": 2
+        },
+        {
+          "px": 116,
+          "count": 2
+        },
+        {
+          "px": 86,
+          "count": 4
+        }
+      ],
+      "transitions": {
+        "durations": [
+          {
+            "ms": 200,
+            "count": 8
+          },
+          {
+            "ms": 300,
+            "count": 2
+          }
+        ],
+        "easings": [
+          {
+            "value": "ease",
+            "count": 10
+          }
+        ]
+      },
+      "layout": {
+        "desktop": {},
+        "phone": {
+          "gutter": 24
+        }
+      },
+      "accentCandidates": [
+        {
+          "value": "rgba(255, 255, 255, 0.04)",
+          "score": 90,
+          "chroma": 0,
+          "controls": 8,
+          "links": 6,
+          "selector": "div.demo__phone > div.plate__foods > button",
+          "crop": "crops/page-4-accent-candidate-1.png"
+        }
+      ],
+      "accentConfidence": 1
+    }
+  ],
+  "pageShots": [
+    {
+      "url": "https://divithchhajed.com/",
+      "desktop": ".open-design/.extract/divithchhajed-com/desktop.png",
+      "mobile": ".open-design/.extract/divithchhajed-com/mobile.png"
+    },
+    {
+      "url": "https://divithchhajed.com/about",
+      "desktop": ".open-design/.extract/divithchhajed-com/page-2-desktop.png",
+      "mobile": ".open-design/.extract/divithchhajed-com/page-2-mobile.png"
+    },
+    {
+      "url": "https://divithchhajed.com/work",
+      "desktop": ".open-design/.extract/divithchhajed-com/page-3-desktop.png",
+      "mobile": ".open-design/.extract/divithchhajed-com/page-3-mobile.png"
+    },
+    {
+      "url": "https://divithchhajed.com/playground",
+      "desktop": ".open-design/.extract/divithchhajed-com/page-4-desktop.png",
+      "mobile": ".open-design/.extract/divithchhajed-com/page-4-mobile.png"
+    }
+  ],
+  "blocked": [],
+  "marks": [
+    ".open-design/.extract/divithchhajed-com/favicon.ico"
+  ],
+  "brandKit": {
+    "marks": [
+      {
+        "role": "icon",
+        "path": "icon.ico",
+        "format": "ico"
+      },
+      {
+        "role": "touch-icon",
+        "path": "touch-icon.png",
+        "format": "png"
+      },
+      {
+        "role": "social",
+        "path": "social.jpg",
+        "format": "jpg"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Bebas Neue",
+        "weights": [
+          "400"
+        ],
+        "source": "google",
+        "licence": "free",
+        "stylesheet": "https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&display=swap"
+      },
+      {
+        "family": "Inter",
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ],
+        "source": "google",
+        "licence": "free",
+        "stylesheet": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      }
+    ],
+    "components": {
+      "card": {
+        "selector": "div.page-loader__wall",
+        "height": 900,
+        "paddingY": 0,
+        "paddingX": 0,
+        "fontWeight": 400,
+        "fontSize": 16,
+        "radius": 0,
+        "background": "#1f30ff",
+        "color": "#f4f2ee",
+        "width": 1440,
+        "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+        "letterSpacing": 0,
+        "textAlign": "start",
+        "crop": "crops/component-card.png"
+      }
+    },
+    "voice": {
+      "samples": [
+        {
+          "page": "/",
+          "kind": "title",
+          "text": "Divith Chhajed | Front-End Developer, Business Development & Collab Manager | Web3, DeFi, NFT"
+        },
+        {
+          "page": "/",
+          "kind": "description",
+          "text": "Divith Chhajed (Div) - Front-End Developer and Business Development specialist with expertise in Web3, DeFi, and NFT projects. Experienced Collab Manager with 30+ projects and 1000+ connections across the blockchain ecosystem."
+        },
+        {
+          "page": "/",
+          "kind": "h2",
+          "text": "What I do SERVICESSERVICES"
+        },
+        {
+          "page": "/",
+          "kind": "paragraph",
+          "text": "I'mDiv.Iconnectpeople,projectsandideas,andbuildtheinterfacestheyliveon.CollabsandpartnershipsforWeb3teams,andfront-endforanyteamthatwantsgrowththatcompounds."
+        },
+        {
+          "page": "/about",
+          "kind": "title",
+          "text": "About | Divith Chhajed"
+        },
+        {
+          "page": "/about",
+          "kind": "description",
+          "text": "Divith Chhajed (Div) - Front-End Developer and Business Development specialist with expertise in Web3, DeFi, and NFT projects. Experienced Collab Manager with 30+ projects and 1000+ connections across the blockchain ecosystem."
+        },
+        {
+          "page": "/about",
+          "kind": "h1",
+          "text": "DIVITHDIVITHCHHAJEDCHHAJED"
+        },
+        {
+          "page": "/about",
+          "kind": "h2",
+          "text": "RELATIONSHIP INFRASTRUCTURERELATIONSHIP INFRASTRUCTURE"
+        },
+        {
+          "page": "/about",
+          "kind": "h2",
+          "text": "Skills TOOLKITTOOLKIT"
+        },
+        {
+          "page": "/about",
+          "kind": "cta",
+          "text": "All companies"
+        },
+        {
+          "page": "/about",
+          "kind": "cta",
+          "text": "In touch 2"
+        },
+        {
+          "page": "/about",
+          "kind": "cta",
+          "text": "Kitefield Labs@mira_k · VC"
+        },
+        {
+          "page": "/about",
+          "kind": "cta",
+          "text": "Northpine Protocol@samwrites · DeFi"
+        },
+        {
+          "page": "/about",
+          "kind": "cta",
+          "text": "Orbitline Capitalno contact yet · LP"
+        },
+        {
+          "page": "/about",
+          "kind": "nav",
+          "text": "HOMEHHOOMMEE"
+        },
+        {
+          "page": "/about",
+          "kind": "nav",
+          "text": "WORKWWOORRKK"
+        },
+        {
+          "page": "/about",
+          "kind": "nav",
+          "text": "PLAYGROUNDPPLLAAYYGGRROOUUNNDD"
+        },
+        {
+          "page": "/about",
+          "kind": "nav",
+          "text": "ABOUTAABBOOUUTT"
+        },
+        {
+          "page": "/about",
+          "kind": "nav",
+          "text": "CONTACTCCOONNTTAACCTT"
+        },
+        {
+          "page": "/about",
+          "kind": "paragraph",
+          "text": "Istartedoutwritingfront-endforagenciesandEdTechteams.ThenIfellintoWeb3,wherethehardestproblemwasneverthecode.Itwaspeople.SincethenI'veruncollabs,partnershipsandKOLcampaignsfor30+projects,andIstillbuildthingsonthesidebecauseIcan'thelpit."
+        },
+        {
+          "page": "/work",
+          "kind": "title",
+          "text": "Work | Divith Chhajed"
+        },
+        {
+          "page": "/work",
+          "kind": "description",
+          "text": "Divith Chhajed (Div) - Front-End Developer and Business Development specialist with expertise in Web3, DeFi, and NFT projects. Experienced Collab Manager with 30+ projects and 1000+ connections across the blockchain ecosystem."
+        },
+        {
+          "page": "/work",
+          "kind": "h2",
+          "text": "In the ROOM WITHROOM WITH"
+        },
+        {
+          "page": "/work",
+          "kind": "nav",
+          "text": "HOMEHHOOMMEE"
+        },
+        {
+          "page": "/work",
+          "kind": "nav",
+          "text": "WORKWWOORRKK"
+        },
+        {
+          "page": "/work",
+          "kind": "nav",
+          "text": "PLAYGROUNDPPLLAAYYGGRROOUUNNDD"
+        },
+        {
+          "page": "/work",
+          "kind": "nav",
+          "text": "ABOUTAABBOOUUTT"
+        },
+        {
+          "page": "/work",
+          "kind": "nav",
+          "text": "CONTACTCCOONNTTAACCTT"
+        },
+        {
+          "page": "/playground",
+          "kind": "title",
+          "text": "Playground | Divith Chhajed"
+        },
+        {
+          "page": "/playground",
+          "kind": "description",
+          "text": "Divith Chhajed (Div) - Front-End Developer and Business Development specialist with expertise in Web3, DeFi, and NFT projects. Experienced Collab Manager with 30+ projects and 1000+ connections across the blockchain ecosystem."
+        },
+        {
+          "page": "/playground",
+          "kind": "h1",
+          "text": "PLAYGROUNDPLAYGROUND"
+        },
+        {
+          "page": "/playground",
+          "kind": "h2",
+          "text": "NAGNAG"
+        },
+        {
+          "page": "/playground",
+          "kind": "h2",
+          "text": "PLATEPLATE"
+        },
+        {
+          "page": "/playground",
+          "kind": "cta",
+          "text": "🥣Oats150"
+        },
+        {
+          "page": "/playground",
+          "kind": "cta",
+          "text": "I'M INTERESTED"
+        },
+        {
+          "page": "/playground",
+          "kind": "cta",
+          "text": "Add"
+        },
+        {
+          "page": "/playground",
+          "kind": "cta",
+          "text": "🥗Salad120"
+        },
+        {
+          "page": "/playground",
+          "kind": "nav",
+          "text": "HOMEHHOOMMEE"
+        },
+        {
+          "page": "/playground",
+          "kind": "nav",
+          "text": "WORKWWOORRKK"
+        },
+        {
+          "page": "/playground",
+          "kind": "nav",
+          "text": "PLAYGROUNDPPLLAAYYGGRROOUUNNDD"
+        },
+        {
+          "page": "/playground",
+          "kind": "nav",
+          "text": "ABOUTAABBOOUUTT"
+        },
+        {
+          "page": "/playground",
+          "kind": "nav",
+          "text": "CONTACTCCOONNTTAACCTT"
+        },
+        {
+          "page": "/playground",
+          "kind": "paragraph",
+          "text": "Ignore that task for a few seconds and see what happens… or add your own."
+        }
+      ],
+      "headingCase": "mixed",
+      "avgSentenceWords": 15,
+      "person": "second",
+      "exclamations": 0,
+      "emoji": 2
+    },
+    "imagery": {
+      "hero": "none"
+    },
+    "motion": {
+      "hover": "none",
+      "focus": "none",
+      "entrance": {
+        "kind": "fade",
+        "duration": 100,
+        "easing": "linear",
+        "targets": [
+          "other"
+        ]
+      },
+      "load": {
+        "duration": 500,
+        "targets": [
+          "section"
+        ]
+      },
+      "library": "lenis",
+      "reducedMotion": true
+    }
+  },
+  "components": {
+    "card": {
+      "selector": "div.page-loader__wall",
+      "height": 900,
+      "paddingY": 0,
+      "paddingX": 0,
+      "fontWeight": 400,
+      "fontSize": 16,
+      "radius": 0,
+      "background": "#1f30ff",
+      "color": "#f4f2ee",
+      "width": 1440,
+      "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "letterSpacing": 0,
+      "textAlign": "start",
+      "crop": "crops/component-card.png"
+    }
+  },
+  "notes": [
+    "1 cross-origin stylesheet(s) couldn't be read, so their custom properties and @font-face sources are missing; computed values are unaffected.",
+    "No dark theme was found: the site looks the same under prefers-color-scheme: dark and with a dark theme attribute on the root element. No dark values were returned.",
+    "--accent: the first page uses #8f9bff, but 3 of 4 pages use #ffffff14, so the draft takes #ffffff14. The first page may be a campaign or a different section.",
+    "The hero paints a gradient: radial-gradient(90% 70% at 75% 50%, rgba(20, 26, 107, 0.7) 0%, rgba(0, 0, 0, 0) 70%). Describe it in DESIGN.md.",
+    "Pages disagree on --fg, --muted, --accent: the draft takes the value most pages use (the first page's on a tie); see draft.conflicts.",
+    "Also measured, from the home page's navigation: https://divithchhajed.com/about, https://divithchhajed.com/work, https://divithchhajed.com/playground. Pass discover: false to measure only the page given."
+  ],
+  "draft": {
+    "tokens": {
+      "--bg": "#0a0e2a",
+      "--surface": "#1f30ff",
+      "--fg": "#f4f2ee",
+      "--muted": "#8c90b0",
+      "--border": "#1d2560",
+      "--accent": "#ffffff14",
+      "--meta": "#8c90b0",
+      "--accent-on": "#f4f2ee",
+      "--fg-2": "#ffffff",
+      "--accent-hover": "#1f30ff40",
+      "--accent-active": "#1f30ff40",
+      "--font-body": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "--text-base": "63.36px",
+      "--text-4xl": "216px",
+      "--text-3xl": "172.8px",
+      "--text-2xl": "129.6px",
+      "--text-xl": "100.8px",
+      "--text-lg": "86.4px",
+      "--text-sm": "47.52px",
+      "--text-xs": "10px",
+      "--leading-body": "1.12",
+      "--font-display": "\"Bebas Neue\", Impact, sans-serif",
+      "--leading-tight": "0.88",
+      "--tracking-display": "-0.02em",
+      "--radius-pill": "9999px",
+      "--radius-sm": "17px",
+      "--radius-md": "17px",
+      "--radius-lg": "40px",
+      "--space-2": "10px",
+      "--space-1": "4px",
+      "--space-3": "12px",
+      "--space-12": "44px",
+      "--container-gutter-desktop": "72px",
+      "--container-gutter-phone": "24px",
+      "--motion-base": "100ms",
+      "--ease-standard": "ease",
+      "--motion-slow": "100ms"
+    },
+    "unmeasured": [
+      "--surface-warm",
+      "--border-soft",
+      "--success",
+      "--warn",
+      "--danger",
+      "--font-mono",
+      "--space-4",
+      "--space-5",
+      "--space-6",
+      "--space-8",
+      "--section-y-desktop",
+      "--section-y-tablet",
+      "--section-y-phone",
+      "--elev-flat",
+      "--elev-ring",
+      "--elev-raised",
+      "--focus-ring",
+      "--motion-fast",
+      "--container-max",
+      "--container-gutter-tablet"
+    ],
+    "sources": {
+      "--bg": {
+        "selector": "body",
+        "crop": "crops/bg.png",
+        "page": "https://divithchhajed.com/",
+        "coverage": {
+          "pages": 4,
+          "of": 4
+        },
+        "scope": "site-wide"
+      },
+      "--surface": {
+        "selector": "div.layout > div.page-loader > div.page-loader__wall",
+        "crop": "crops/surface.png",
+        "page": "https://divithchhajed.com/",
+        "coverage": {
+          "pages": 4,
+          "of": 4
+        },
+        "scope": "site-wide"
+      },
+      "--fg": {
+        "selector": "div.home__content > section.intro > p.intro__text",
+        "crop": "crops/fg.png",
+        "page": "https://divithchhajed.com/",
+        "coverage": {
+          "pages": 3,
+          "of": 4
+        },
+        "scope": "section"
+      },
+      "--muted": {
+        "selector": "div.layout > div.page-loader > div.page-loader__meta",
+        "crop": "crops/muted.png",
+        "page": "https://divithchhajed.com/",
+        "coverage": {
+          "pages": 2,
+          "of": 4
+        },
+        "scope": "section"
+      },
+      "--border": {
+        "selector": "div.services__stage > ul.services__list > li.services__row",
+        "crop": "crops/border.png",
+        "page": "https://divithchhajed.com/",
+        "coverage": {
+          "pages": 3,
+          "of": 4
+        },
+        "scope": "section"
+      },
+      "--accent": {
+        "selector": "div.demo__phone > div.crm__tabs > button.is-active",
+        "crop": "crops/page-2-accent.png",
+        "page": "https://divithchhajed.com/about",
+        "coverage": {
+          "pages": 3,
+          "of": 4
+        },
+        "scope": "section",
+        "candidates": [
+          {
+            "hex": "#ffffff14",
+            "score": 29,
+            "chroma": 0,
+            "controls": 1,
+            "links": 6,
+            "selector": "div.demo__phone > div.crm__tabs > button.is-active",
+            "crop": "crops/page-2-accent-candidate-1.png"
+          }
+        ],
+        "choiceConfidence": 1
+      },
+      "--meta": {
+        "selector": "div.page-loader > div.page-loader__meta > span",
+        "crop": "crops/page-2-meta.png",
+        "page": "https://divithchhajed.com/about",
+        "coverage": {
+          "pages": 1,
+          "of": 4
+        },
+        "scope": "page-local"
+      },
+      "--accent-on": {
+        "selector": "div.demo__phone > div.crm__tabs > button.is-active",
+        "crop": "crops/page-2-accent-on.png",
+        "page": "https://divithchhajed.com/about",
+        "coverage": {
+          "pages": 2,
+          "of": 4
+        },
+        "scope": "section"
+      },
+      "--fg-2": {
+        "selector": "li > a > span.rolling-text",
+        "crop": "crops/page-3-fg-2.png",
+        "page": "https://divithchhajed.com/work",
+        "coverage": {
+          "pages": 2,
+          "of": 4
+        },
+        "scope": "section"
+      },
+      "--accent-hover": {
+        "selector": "div.demo__phone > div.plate__foods > button:hover",
+        "crop": "crops/page-4-accent.png",
+        "page": "https://divithchhajed.com/playground",
+        "coverage": {
+          "pages": 1,
+          "of": 4
+        },
+        "scope": "page-local"
+      },
+      "--accent-active": {
+        "selector": "div.demo__phone > div.plate__foods > button:active",
+        "crop": "crops/page-4-accent.png",
+        "page": "https://divithchhajed.com/playground",
+        "coverage": {
+          "pages": 1,
+          "of": 4
+        },
+        "scope": "page-local"
+      },
+      "--font-body": {
+        "selector": "div.home__content > section.intro > p.intro__text",
+        "page": "https://divithchhajed.com/"
+      },
+      "--font-display": {
+        "selector": "section.about__hero > div.about__intro > h1.about__name",
+        "page": "https://divithchhajed.com/"
+      },
+      "--motion-base": {
+        "selector": "load on div.services__float",
+        "page": "https://divithchhajed.com/",
+        "basis": "observed"
+      },
+      "--ease-standard": {
+        "selector": "load on div.services__float",
+        "page": "https://divithchhajed.com/",
+        "basis": "observed"
+      },
+      "--motion-slow": {
+        "selector": "scroll entrance on other",
+        "page": "https://divithchhajed.com/",
+        "basis": "observed"
+      }
+    },
+    "conflicts": [
+      {
+        "token": "--fg",
+        "value": "#8c90b0",
+        "page": "https://divithchhajed.com/playground",
+        "selector": "div.build__copy > ul.build__stack > li",
+        "crop": "crops/page-4-fg.png",
+        "coverage": {
+          "pages": 1,
+          "of": 4
+        }
+      },
+      {
+        "token": "--muted",
+        "value": "#ffffff",
+        "page": "https://divithchhajed.com/about",
+        "selector": "div.relationship-infra__content > div.relationship-infra__text > p",
+        "crop": "crops/page-2-muted.png",
+        "coverage": {
+          "pages": 1,
+          "of": 4
+        }
+      },
+      {
+        "token": "--muted",
+        "value": "#f4f2ee",
+        "page": "https://divithchhajed.com/playground",
+        "selector": "div.demo__phone > ul.nag__list > li",
+        "crop": "crops/page-4-muted.png",
+        "coverage": {
+          "pages": 1,
+          "of": 4
+        }
+      },
+      {
+        "token": "--accent",
+        "value": "#8f9bff",
+        "page": "https://divithchhajed.com/",
+        "selector": "div.home__content > section.intro > a.intro__link",
+        "crop": "crops/accent.png",
+        "coverage": {
+          "pages": 1,
+          "of": 4
+        }
+      }
+    ],
+    "notes": [
+      "--accent: the first page uses #8f9bff, but 3 of 4 pages use #ffffff14, so the draft takes #ffffff14. The first page may be a campaign or a different section.",
+      "The hero paints a gradient: radial-gradient(90% 70% at 75% 50%, rgba(20, 26, 107, 0.7) 0%, rgba(0, 0, 0, 0) 70%). Describe it in DESIGN.md."
+    ],
+    "consistency": {
+      "colours": 0.97,
+      "radii": 1,
+      "fonts": 1,
+      "spacing": 0.52,
+      "outliers": [
+        {
+          "kind": "colour",
+          "value": "#8c90b0",
+          "token": "--fg",
+          "page": "https://divithchhajed.com/playground",
+          "selector": "div.build__copy > ul.build__stack > li",
+          "crop": "crops/page-4-fg.png"
+        },
+        {
+          "kind": "colour",
+          "value": "#ffffff",
+          "token": "--muted",
+          "page": "https://divithchhajed.com/about",
+          "selector": "div.relationship-infra__content > div.relationship-infra__text > p",
+          "crop": "crops/page-2-muted.png"
+        },
+        {
+          "kind": "colour",
+          "value": "#f4f2ee",
+          "token": "--muted",
+          "page": "https://divithchhajed.com/playground",
+          "selector": "div.demo__phone > ul.nag__list > li",
+          "crop": "crops/page-4-muted.png"
+        },
+        {
+          "kind": "colour",
+          "value": "#8f9bff",
+          "token": "--accent",
+          "page": "https://divithchhajed.com/",
+          "selector": "div.home__content > section.intro > a.intro__link",
+          "crop": "crops/accent.png"
+        }
+      ]
+    }
+  }
+}

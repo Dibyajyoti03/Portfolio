@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title description">
+  <title id="title">Dibyajyoti Mohanty, Java Full Stack Developer</title>
+  <desc id="description">Developer portfolio focused on Java, Spring Boot, ReactJS, Oracle SQL, and AWS.</desc>
+  <rect width="1200" height="330" rx="18" fill="#0b080c"/>
+  <path d="M18 0h4v330h-4z" fill="#c2a4ff"/>
+  <text x="64" y="70" fill="#c2a4ff" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">DEVELOPER PORTFOLIO</text>
+  <text x="62" y="142" fill="#eae5ec" font-family="Arial, sans-serif" font-size="48" font-weight="700">Dibyajyoti Mohanty</text>
+  <text x="64" y="188" fill="#c2a4ff" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="1">JAVA FULL STACK DEVELOPER</text>
+  <text x="64" y="224" fill="#a69eb0" font-family="Arial, sans-serif" font-size="17">Building backend services and responsive web experiences.</text>
+  <g font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="64" y="260" width="110" height="38" rx="19" fill="#17121a" stroke="#594a70"/>
+    <text x="119" y="284" fill="#eae5ec">JAVA</text>
+    <rect x="188" y="260" width="160" height="38" rx="19" fill="#17121a" stroke="#594a70"/>
+    <text x="268" y="284" fill="#eae5ec">SPRING BOOT</text>
+    <rect x="362" y="260" width="120" height="38" rx="19" fill="#17121a" stroke="#594a70"/>
+    <text x="422" y="284" fill="#eae5ec">REACTJS</text>
+    <rect x="496" y="260" width="142" height="38" rx="19" fill="#17121a" stroke="#594a70"/>
+    <text x="567" y="284" fill="#eae5ec">ORACLE SQL</text>
+    <rect x="652" y="260" width="84" height="38" rx="19" fill="#17121a" stroke="#594a70"/>
+    <text x="694" y="284" fill="#eae5ec">AWS</text>
+  </g>
+  <text x="1004" y="193" fill="#594a70" font-family="Arial, sans-serif" font-size="108" font-weight="700" text-anchor="middle">&lt;/&gt;</text>
+</svg>
