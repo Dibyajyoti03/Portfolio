@@ -60,3 +60,7 @@ npm run dev
 ```
 
 Create a production build with `npm run build`. The Vercel build command is `npm run build`, and the output directory is `dist`.
+
+## CI/CD
+
+GitHub Actions runs `npm ci` and `npm run build` for pull requests targeting `main` and pushes to `main`. Vercel's Git integration handles preview deployments and production deployments from `main`.

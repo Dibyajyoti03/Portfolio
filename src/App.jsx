@@ -54,7 +54,8 @@ const clientProjects = [
   {
     name: "SLTech CRM",
     type: "CRM project",
-    details: ["CRM project for SLTech."],
+    details: ["A CRM interface for SLTech, focused on customer relationship management and business workflows."],
+    stack: ["ReactJS"],
     sandbox: false,
   },
   {
@@ -62,15 +63,17 @@ const clientProjects = [
     type: "E-commerce",
     url: "https://dazzle-landing-page.lovable.app/",
     linkLabel: "Visit website",
-    details: ["E-commerce project for Manka Jewellery."],
+    details: ["An online store for waterproof, anti-tarnish stainless-steel jewellery, with product categories and shopping."],
+    stack: ["ReactJS"],
     sandbox: false,
   },
   {
     name: "Brew & Co",
-    type: "Website",
+    type: "Cafe Website",
     url: "https://brewandco.in/",
     linkLabel: "Visit website",
-    details: ["Website project for Brew & Co."],
+    details: ["A specialty coffee roastery and bistro website featuring its menu, story, spaces, and table bookings."],
+    stack: ["ReactJS"],
     sandbox: false,
   },
   {
@@ -78,15 +81,17 @@ const clientProjects = [
     type: "NGO website",
     url: "https://askmmfaet.org/",
     linkLabel: "Visit website",
-    details: ["Website for the Advocate Susil Kumar Mohapatra Memorial Foundation and Educational Trust."],
+    details: ["An NGO website sharing the foundation's education and community mission, with options to join, volunteer, and donate."],
+    stack: ["ReactJS"],
     sandbox: false,
   },
   {
     name: "Varsha Matrimony",
-    type: "Website",
+    type: "Matrimonial Website",
     url: "https://varshamatrimony.com/",
     linkLabel: "Visit website",
-    details: ["Website project for Varsha Matrimony."],
+    details: ["A matchmaking platform with profile registration, verified-profile search, membership plans, and success stories."],
+    stack: ["ReactJS"],
     sandbox: false,
   },
   {
@@ -94,7 +99,8 @@ const clientProjects = [
     type: "Interior design website",
     url: "https://duromaker.vercel.app/",
     linkLabel: "Visit website",
-    details: ["Website project for Duro Maker Interior Design."],
+    details: ["An interior-design studio website showcasing space planning, bespoke interiors, modular kitchens, and turnkey services."],
+    stack: ["ReactJS"],
     sandbox: false,
   },
 ];
@@ -176,7 +182,7 @@ const timeline = [
   {
     date: "Aug 1 - Sep 15",
     title: "Internship - BlinkieFash",
-    detail: "Internship at BlinkieFash, a fashion marketplace serving brands, boutiques, and local stores.",
+    detail: "Built the complete frontend from scratch during an internship at BlinkieFash, a fashion marketplace serving brands, boutiques, and local stores.",
     url: "https://blinkiefash.in/",
   },
   {
@@ -197,12 +203,12 @@ const timeline = [
   {
     date: "Mar 2021",
     title: "12th Science",
-    detail: "D.A.V Public School, Kukatpally, Hyderabad - 70.01%.",
+    detail: "D.A.V Public School, Kukatpally, Hyderabad - 70.01",
   },
   {
     date: "Mar 2019",
     title: "10th",
-    detail: "D.A.V Public School, CDA Sector-6, Cuttack - 77.8%.",
+    detail: "D.A.V Public School, CDA Sector-6, Cuttack - 77.8",
   },
 ];
 
@@ -240,25 +246,45 @@ function Header({ theme, onThemeChange }) {
       .map(({ href }) => document.querySelector(href))
       .filter(Boolean);
 
-    if (!("IntersectionObserver" in window)) {
+    if (sections.length === 0) {
       return undefined;
     }
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visibleSection = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+    let frameId = 0;
 
-        if (visibleSection) {
-          setActiveSection(visibleSection.target.id);
-        }
-      },
-      { rootMargin: "-22% 0px -62% 0px", threshold: [0, 0.15, 0.4] },
-    );
+    const updateActiveSection = () => {
+      frameId = 0;
+      const activationPoint = window.innerHeight * 0.68;
+      const currentSection = sections.find((section) => {
+        const { top, bottom } = section.getBoundingClientRect();
+        return top <= activationPoint && bottom > activationPoint;
+      });
+      const previousSection = sections.reduce((previous, section) => (
+        section.getBoundingClientRect().top <= activationPoint ? section : previous
+      ), sections[0]);
 
-    sections.forEach((section) => observer.observe(section));
-    return () => observer.disconnect();
+      setActiveSection((currentSection || previousSection).id);
+    };
+
+    const scheduleUpdate = () => {
+      if (!frameId) {
+        frameId = window.requestAnimationFrame(updateActiveSection);
+      }
+    };
+
+    window.addEventListener("scroll", scheduleUpdate, { passive: true });
+    window.addEventListener("resize", scheduleUpdate);
+    window.addEventListener("hashchange", scheduleUpdate);
+    scheduleUpdate();
+
+    return () => {
+      window.removeEventListener("scroll", scheduleUpdate);
+      window.removeEventListener("resize", scheduleUpdate);
+      window.removeEventListener("hashchange", scheduleUpdate);
+      if (frameId) {
+        window.cancelAnimationFrame(frameId);
+      }
+    };
   }, []);
 
   const closeMenu = () => setIsMenuOpen(false);
@@ -490,18 +516,23 @@ function Experience() {
           description="Internships, project work, and the education behind my full-stack foundation."
         />
         <div className="timeline-list">
-          {timeline.map((item) => (
-            <article className="timeline-item" key={`${item.date}-${item.title}`}>
-              <time>{item.date}</time>
-              <div className="timeline-content">
-                <h3>{item.title}</h3>
-                <p>{item.detail}</p>
-                {item.url && (
-                  <a className="text-link" href={item.url} target="_blank" rel="noreferrer">
-                    Visit BlinkieFash
-                    <i className="bi bi-arrow-up-right" aria-hidden="true"></i>
-                  </a>
-                )}
+          {timeline.map((item, index) => (
+            <article
+              className={`timeline-item timeline-item--${index % 2 === 0 ? "left" : "right"}`}
+              key={`${item.date}-${item.title}`}
+            >
+              <div className="timeline-entry">
+                <time>{item.date}</time>
+                <div className="timeline-content">
+                  <h3>{item.title}</h3>
+                  <p>{item.detail}</p>
+                  {item.url && (
+                    <a className="text-link" href={item.url} target="_blank" rel="noreferrer">
+                      Visit BlinkieFash
+                      <i className="bi bi-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                  )}
+                </div>
               </div>
             </article>
           ))}
@@ -561,6 +592,71 @@ function App() {
   });
 
   useEffect(() => {
+    let isMounted = true;
+    let motion;
+
+    Promise.all([import("gsap"), import("gsap/ScrollTrigger")])
+      .then(([{ gsap }, { ScrollTrigger }]) => {
+        if (!isMounted) return;
+
+        gsap.registerPlugin(ScrollTrigger);
+        motion = gsap.matchMedia();
+        motion.add("(prefers-reduced-motion: no-preference)", () => {
+          gsap.utils.toArray(".portfolio-site .work-item").forEach((item) => {
+            gsap.fromTo(
+              item,
+              { y: 10, "--work-reveal": 0 },
+              {
+                y: 0,
+                "--work-reveal": 1,
+                duration: 0.6,
+                ease: "power3.out",
+                immediateRender: false,
+                scrollTrigger: {
+                  trigger: item,
+                  start: "top 70%",
+                  once: true,
+                },
+              },
+            );
+          });
+
+          gsap.utils.toArray(".portfolio-site .timeline-item").forEach((item) => {
+            const entry = item.querySelector(".timeline-entry");
+            const startX = window
+              .getComputedStyle(entry)
+              .getPropertyValue("--timeline-enter-x")
+              .trim();
+
+            gsap.fromTo(
+              entry,
+              { x: startX },
+              {
+                x: 0,
+                duration: 0.6,
+                ease: "power3.out",
+                immediateRender: false,
+                scrollTrigger: {
+                  trigger: item,
+                  start: "top 72%",
+                  once: true,
+                },
+              },
+            );
+          });
+        });
+      })
+      .catch((error) => {
+        console.error("Failed to initialize scroll animations:", error);
+      });
+
+    return () => {
+      isMounted = false;
+      motion?.revert();
+    };
+  }, []);
+
+  useEffect(() => {
     document.documentElement.dataset.theme = theme;
     try {
       window.localStorage.setItem("portfolio-theme", theme);
@@ -584,9 +680,7 @@ function App() {
         </main>
         <footer className="site-footer">
           <div className="site-container footer-inner">
-            <span>© {new Date().getFullYear()} {profile.name}</span>
-            <span>Java · Spring Boot · React</span>
-            <a href="#home">Back to top <i className="bi bi-arrow-up" aria-hidden="true"></i></a>
+            <span className="footer-credit">© {new Date().getFullYear()} {profile.name}</span>
           </div>
         </footer>
       </div>
