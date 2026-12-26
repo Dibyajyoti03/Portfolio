@@ -12,7 +12,7 @@ const profile = {
   phone: "+91 63700 24589",
   linkedin: "https://www.linkedin.com/in/dibyajyoti-mohanty-1640b7256/",
   github: "https://github.com/Dibyajyoti03",
-  resume: "assets/Dibyajyoti_Resume_Updated.docx",
+  resume: "/assets/Dibyajyoti_Resume_Updated.docx",
 };
 
 const navItems = [
@@ -327,7 +327,12 @@ function Header({ theme, onThemeChange }) {
           </nav>
           <div className="header-actions">
             <ThemeSwitch theme={theme} onThemeChange={onThemeChange} />
-            <a className="button button-small button-outline" href={profile.resume} download onClick={closeMenu}>
+            <a
+              className="button button-small button-outline"
+              href={profile.resume}
+              download="Dibyajyoti_Mohanty_Resume.docx"
+              onClick={closeMenu}
+            >
               <i className="bi bi-download" aria-hidden="true"></i>
               Resume
             </a>
