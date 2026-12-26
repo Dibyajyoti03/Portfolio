@@ -1436,7 +1436,6 @@ h1 span {
   align-items: center;
   position: relative;
   z-index: 10;
-  width: 100%;
 }
 
 .anime-coder-svg {
@@ -1966,9 +1965,11 @@ h1 span {
 .ttt-board {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
   gap: 8px;
   aspect-ratio: 1;
-}
+  flex-shrink: 0;
+  }
 
 .ttt-cell {
   background: rgba(194, 164, 255, 0.02);
